@@ -1,0 +1,15 @@
+[project]
+name = "sparker"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "notebook>=7.5.0",
+    "pyspark==3.5.7",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.1.0",
+]
